@@ -65,6 +65,9 @@ updates:
         versions: [">=1.9.0"]
       - dependency-name: "androidx.core:core-ktx"
         versions: [">=1.15.0"]
+      # Biometric 1.4.0 AAR metadata requires compile SDK 36 (MAINTAINER.md).
+      - dependency-name: "androidx.biometric:biometric"
+        versions: [">=1.4.0"]
       - dependency-name: "androidx.recyclerview:recyclerview"
         versions: [">=1.4.0"]
       - dependency-name: "androidx.swiperefreshlayout:swiperefreshlayout"
