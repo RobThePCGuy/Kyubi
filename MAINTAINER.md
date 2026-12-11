@@ -131,6 +131,7 @@ are deferred for the following observed reasons:
 | Navigation runtime 2.9+ | Local 2.9.0 release compilation passes, but [the publisher requires KGP 2.0+](https://developer.android.com/jetpack/androidx/releases/navigation#2.9.0-beta01), so hold that unsupported track for migration. The 2.10.1 AAR adds Kotlin metadata 2.1.0 and requires API 24, above Kyubi's API 23 floor. Runtime 2.8 updates remain eligible for CI review. The existing Safe Args plugin 2.9.8 still builds; its exclusion starts at the observed 2.10 failure. |
 | RecyclerView 1.4.0, SwipeRefreshLayout 1.2.0, Transition 1.7.1, SplashScreen 1.2.0 | Published AAR metadata requires compile SDK 35; some also require AGP 8.6. |
 | Core 1.19.0 | Published AAR metadata requires compile SDK 37 and AGP 9.1. |
+| Biometric 1.4.0 (#69, 2026-12-10) | `checkReleaseAarMetadata` fails: the AAR requires compile SDK 36, and AGP 8.5.1 recommends 34 at most. Biometric stays at 1.1.0; the rest of that group (Bouncy Castle 1.87, Retrofit 2.12.0, OkHttp 4.12.1, jgit 7.8.1, Gradle wrapper 8.14.8) is taken. |
 | Material 1.14.0 | Its POM pulls Core 1.16.0, crossing the SDK 34 boundary indirectly. |
 | Rikkax RecyclerView 1.4.0 | A local Gradle resolution fails: this artifact is absent from Google Maven, Maven Central and JitPack. Only that exact version is ignored. |
 
