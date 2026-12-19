@@ -1,8 +1,8 @@
 {
   "kyubi": {
-    "version": "31.0-kitsune.110af3bb",
-    "buildCode": 31025,
-    "link": "https://github.com/RobThePCGuy/Kyubi/releases/download/v31.0-110af3bb/app-release.apk",
-    "note": "https://robthepcguy.github.io/Kyubi/notes/v31.0-110af3bb.md"
+    "version": "31.0-kitsune.1d399abd",
+    "buildCode": 31026,
+    "link": "https://github.com/RobThePCGuy/Kyubi/releases/download/v31.0-1d399abd/app-release.apk",
+    "note": "https://robthepcguy.github.io/Kyubi/notes/v31.0-1d399abd.md"
   }
 }
