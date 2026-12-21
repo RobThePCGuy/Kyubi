@@ -76,6 +76,9 @@ updates:
         versions: [">=1.6.0"]
       - dependency-name: "androidx.core:core-splashscreen"
         versions: [">=1.2.0"]
+      # jgit 8 is compiled for Java 25; the build stays on JDK 17 (MAINTAINER.md).
+      - dependency-name: "org.eclipse.jgit:org.eclipse.jgit"
+        versions: [">=8.0.0"]
       - dependency-name: "com.google.android.material:material"
         versions: [">=1.14.0"]
       # This particular version is absent from every configured repository.
